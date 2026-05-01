@@ -1,0 +1,6 @@
+FirstName,LastName,Department,Title,Manager,TargetOU,Groups
+Rahul,Sharma,Infrastructure,Cloud Engineer,admin.user,OU=CloudTeam,OU=IT,DC=corp,DC=local,AZ-Team;VPN-Users;M365-E3
+Priya,Patel,EndpointManagement,Desktop Engineer,admin.user,OU=EndpointTeam,OU=IT,DC=corp,DC=local,Intune-Users;VPN-Users;M365-E3
+Anil,Kumar,ServiceDesk,ServiceNow Admin,helpdesk.manager,OU=ServiceDesk,OU=IT,DC=corp,DC=local,SNOW-Admins;VPN-Users;M365-F3
+Sneha,Mehta,Virtualization,VMware Admin,infra.manager,OU=VirtualizationTeam,OU=IT,DC=corp,DC=local,VMware-Admins;VPN-Users;M365-E3
+Vikram,Joshi,Security,Security Analyst,security.manager,OU=SecurityTeam,OU=IT,DC=corp,DC=local,Defender-Admins;VPN-Users;M365-E5

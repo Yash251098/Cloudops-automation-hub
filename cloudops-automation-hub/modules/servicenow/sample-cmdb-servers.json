@@ -1,0 +1,50 @@
+[
+  {
+    "name": "SRV-WEB-01",
+    "ip_address": "10.10.1.11",
+    "os": "Windows Server 2022",
+    "environment": "Production",
+    "location": "DC-Mumbai",
+    "manufacturer": "Dell",
+    "model": "PowerEdge R750",
+    "cpu_count": 16,
+    "ram_gb": 64,
+    "classification": "Production"
+  },
+  {
+    "name": "SRV-DB-01",
+    "ip_address": "10.10.1.21",
+    "os": "Windows Server 2022",
+    "environment": "Production",
+    "location": "DC-Mumbai",
+    "manufacturer": "HPE",
+    "model": "ProLiant DL380 Gen10",
+    "cpu_count": 32,
+    "ram_gb": 128,
+    "classification": "Production"
+  },
+  {
+    "name": "SRV-DC-01",
+    "ip_address": "10.10.1.5",
+    "os": "Windows Server 2022",
+    "environment": "Production",
+    "location": "DC-Mumbai",
+    "manufacturer": "Dell",
+    "model": "PowerEdge R640",
+    "cpu_count": 8,
+    "ram_gb": 32,
+    "classification": "Production"
+  },
+  {
+    "name": "SRV-APP-DEV-01",
+    "ip_address": "10.20.1.11",
+    "os": "Windows Server 2019",
+    "environment": "Development",
+    "location": "Azure-CentralIndia",
+    "manufacturer": "Microsoft",
+    "model": "Azure VM Standard_D4s_v3",
+    "cpu_count": 4,
+    "ram_gb": 16,
+    "classification": "Non-Production"
+  }
+]
